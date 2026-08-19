@@ -1,0 +1,17 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+DTC_502,DTC,502,Mehrauli Terminal ⇄ Old Delhi Railway Station,3,0066CC,FFFFFF
+DTC_534,DTC,534,Anand Vihar ISBT ⇄ Mehrauli Terminal,3,008844,FFFFFF
+DTC_419,DTC,419,Ambedkar Nagar Terminal ⇄ Old Delhi Railway Station,3,CC3300,FFFFFF
+DIMTS_764,DIMTS,764,Nehru Place Terminal ⇄ Najafgarh Terminal,3,FF6600,FFFFFF
+DTC_181,DTC,181,Jahangirpuri ⇄ Hazrat Nizamuddin Railway Station,3,336699,FFFFFF
+DTC_212,DTC,212,Anand Vihar ISBT ⇄ Kashmere Gate ISBT,3,009966,FFFFFF
+DTC_729,DTC,729,Mori Gate Terminal ⇄ Kapashera Border,3,993366,FFFFFF
+DIMTS_620,DIMTS,620,Shivaji Stadium ⇄ Vasant Kunj Sector C9,3,CC6600,FFFFFF
+DTC_108,DTC,108,Nehru Place Terminal ⇄ Millennium Park Depot,3,006633,FFFFFF
+DTC_EXP_4,DTC,EXP-4,Airport Express Shuttle: Kashmere Gate ⇄ IGI Airport T3,3,0099FF,FFFFFF
+DTC_TMS,DTC,TMS,Mudrika Seva: Outer Ring Road Circular,3,663399,FFFFFF
+DMRC_BLUE,DMRC,Blue Line,Dwarka Sector 21 ⇄ Noida Electronic City / Vaishali,1,0066CC,FFFFFF
+DMRC_YELLOW,DMRC,Yellow Line,Samaypur Badli ⇄ Millennium City Centre Gurugram,1,FFCC00,000000
+DMRC_RED,DMRC,Red Line,Rithala ⇄ Shaheed Sthal (New Bus Adda),1,CC0000,FFFFFF
+DMRC_AIRPORT,DMRC,Airport Express,New Delhi Metro Station ⇄ Yashobhoomi Dwarka Sector 25,1,FF6600,FFFFFF
+DMRC_MAGENTA,DMRC,Magenta Line,Janakpuri West ⇄ Botanical Garden,1,CC0099,FFFFFF

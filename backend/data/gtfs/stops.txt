@@ -1,0 +1,28 @@
+stop_id,stop_code,stop_name,stop_lat,stop_lon,zone_id,stop_url,location_type
+ST_KG_ISBT,KG01,Kashmere Gate ISBT / Metro Hub,28.6675,77.2285,CENTRAL,,0
+ST_OLD_DELHI,OD02,Old Delhi Railway Station (Chandni Chowk),28.6570,77.2290,CENTRAL,,0
+ST_NDLS,ND03,New Delhi Railway Station (Ajmeri Gate / Paharganj),28.6430,77.2220,CENTRAL,,0
+ST_RC,RC04,Rajiv Chowk / Connaught Place Inner Circle,28.6328,77.2197,CENTRAL,,0
+ST_SHIVAJI,SS05,Shivaji Stadium Bus Terminal,28.6295,77.2120,CENTRAL,,0
+ST_ITO,IT06,ITO Crossing / Vikas Marg,28.6290,77.2410,EAST,,0
+ST_ANAND_VIHAR,AV07,Anand Vihar ISBT & Railway Terminal,28.6500,77.3155,EAST,,0
+ST_NOIDA_SEC62,NS08,Noida Sector 62 Electronic City,28.6210,77.3650,EAST,,0
+ST_NIZAMUDDIN,NZ09,Hazrat Nizamuddin Railway Station / Sarai Kale Khan,28.5880,77.2535,SOUTH_EAST,,0
+ST_LAJPAT_NAGAR,LN10,Lajpat Nagar Central Market,28.5700,77.2395,SOUTH,,0
+ST_AIIMS,AI11,AIIMS Hospital / Safdarjung Hospital,28.5672,77.2100,SOUTH,,0
+ST_HAUZ_KHAS,HK12,Hauz Khas Terminal / Metro Interchange,28.5435,77.2065,SOUTH,,0
+ST_NEHRU_PLACE,NP13,Nehru Place Bus Terminal / Commercial Hub,28.5492,77.2520,SOUTH,,0
+ST_AMBEDKAR_NAGAR,AN14,Ambedkar Nagar Terminal (Khanpur BRT),28.5180,77.2340,SOUTH,,0
+ST_MEHRAULI,MH15,Mehrauli Terminal (Qutub Minar),28.5245,77.1855,SOUTH_WEST,,0
+ST_VASANT_KUNJ,VK16,Vasant Kunj Sector C9 Hub,28.5280,77.1490,SOUTH_WEST,,0
+ST_DHAULA_KUAN,DK17,Dhaula Kuan Interchange / Ring Road,28.5925,77.1610,SOUTH_WEST,,0
+ST_AIRPORT_T3,AP18,Indira Gandhi International Airport Terminal 3,28.5562,77.0850,WEST,,0
+ST_DWARKA_SEC21,DW19,Dwarka Sector 21 Intermodal Station,28.5520,77.0580,WEST,,0
+ST_CYBER_CITY,CC20,Cyber City / DLF Phase 2 (Gurugram Corridor),28.4950,77.0880,SOUTH_WEST,,0
+ST_KAROL_BAGH,KB21,Karol Bagh Metro Station & Market,28.6440,77.1885,WEST,,0
+ST_ROHINI_WEST,RW22,Rohini West Sector 10 Terminal,28.7145,77.1140,NORTH_WEST,,0
+ST_DELHI_UNIV,DU23,Delhi University North Campus (Vishwa Vidyalaya),28.6880,77.2085,NORTH,,0
+ST_JAHANGIRPURI,JP24,Jahangirpuri Terminal / Metro Station,28.7250,77.1700,NORTH,,0
+ST_KAPASHERA,KP25,Kapashera Border Terminal,28.5260,77.0780,SOUTH_WEST,,0
+ST_NAJAFGARH,NG26,Najafgarh Terminal,28.6120,76.9850,WEST,,0
+ST_MILLENNIUM_PARK,MP27,Millennium Park Bus Depot / Sarai Kale Khan,28.5940,77.2600,EAST,,0
