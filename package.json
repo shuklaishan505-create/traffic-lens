@@ -1,15 +1,15 @@
 {
-  "name": "smart-transportation-ecosystem",
+  "name": "trafficlens",
   "version": "1.0.0",
-  "description": "Smart Transportation Ecosystem Prototype for Smart Cities",
+  "description": "TrafficLens - Real-Time Traffic Intelligence & Decision-Support Ecosystem",
   "private": true,
   "scripts": {
     "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
     "dev:backend": "npm --prefix backend run dev",
     "dev:frontend": "npm --prefix frontend run dev",
     "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
-    "build": "npm --prefix frontend run build",
-    "start": "npm --prefix backend start",
+    "build": "npm --prefix backend install && npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "node backend/server.js",
     "test:backend": "node backend/test-api.js"
   },
   "devDependencies": {

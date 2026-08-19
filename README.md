@@ -191,3 +191,113 @@ npm run dev
 - **Backend API & System Health**: [http://localhost:5000/api/health](http://localhost:5000/api/health)
 - **Problems We Solve Matrix**: [http://localhost:5000/api/problems-solved](http://localhost:5000/api/problems-solved)
 - **Data Sources Specification**: [http://localhost:5000/api/data-sources](http://localhost:5000/api/data-sources)
+
+---
+
+## 🌐 Running TrafficLens on Local Network (LAN Access)
+
+TrafficLens is configured to listen across all network interfaces (`0.0.0.0`), allowing smartphones, tablets, laptops, and other devices connected to the **same local Wi-Fi / LAN network** to access the dashboard in real time.
+
+### Step-by-Step LAN Setup:
+
+1. **Start the application** on the host machine:
+   ```bash
+   npm run dev
+   ```
+
+2. **Find the host machine's LAN IPv4 address**:
+   - **Windows**: Open Command Prompt / PowerShell and run `ipconfig` (look for *IPv4 Address* under your active Wi-Fi adapter, e.g. `192.168.1.10` or `172.16.44.200`).
+   - **macOS / Linux**: Run `ifconfig` or `ip a` (look for `inet` address under `en0` or `wlan0`).
+
+3. **Access from any device on the same Wi-Fi**:
+   Open any web browser on your phone, tablet, or secondary computer and navigate to:
+   ```
+   http://<LAN_IP>:5173
+   ```
+   *Example*: `http://192.168.1.10:5173` or `http://172.16.44.200:5173`
+
+### 🔒 Network Flow & Proxy Architecture:
+
+```
+[ Other Phone / Tablet / Laptop on same Wi-Fi ]
+                     ↓
+           http://<LAN_IP>:5173
+                     ↓
+        [ Vite React Frontend (Port 5173, host: 0.0.0.0) ]
+                     ↓ (Internal Reverse Proxy '/api')
+        [ Express API Backend (Port 5000, host: 0.0.0.0) ]
+```
+
+> **Note**: The host computer must remain running and connected to the same local network. No paid external cloud or public domain is needed.
+
+---
+
+## 🚀 TrafficLens Production Deployment (Render)
+
+TrafficLens is configured for zero-friction deployment to **Render** as a single-URL unified Web Service where the Express backend serves the optimized React production build.
+
+```
+                    PUBLIC INTERNET
+                           ↓
+             https://trafficlens.onrender.com
+                           ↓
+              TrafficLens Single Web Service
+                           ↓
+     [ Express Backend + Built React Static Assets (/dist) ]
+                           ↓
+     [ Relative API Endpoints: /api/traffic, /api/routes, etc. ]
+```
+
+### 📋 Render Service Specifications:
+
+| Configuration Field | Value | Notes |
+| :--- | :--- | :--- |
+| **Service Type** | **Web Service** | Single unified Node.js service |
+| **Environment / Runtime** | **Node** | Node 18+ or 20+ |
+| **Build Command** | `npm run build` | Installs backend & frontend dependencies, builds Vite UI |
+| **Start Command** | `npm start` | Launches Express server on assigned `$PORT` |
+| **Health Check Path** | `/api/health` | Returns HTTP 200 OK with system status |
+| **Auto-Deploy** | `Yes` (Default) | Automatically redeploys on new commits to `main` branch |
+
+### 🛠️ Step-by-Step Render Deployment Guide:
+
+1. **Push your code to a GitHub Repository**:
+   ```bash
+   git add .
+   git commit -m "feat: configure TrafficLens for Render production deployment"
+   git push origin main
+   ```
+
+2. **Log in to Render Dashboard**:
+   - Go to [https://dashboard.render.com/](https://dashboard.render.com/)
+   - Click **New +** &rarr; Select **Web Service** (or use **Blueprint** with the included `render.yaml`).
+
+3. **Connect Your GitHub Repository**:
+   - Select your repository containing the TrafficLens codebase.
+
+4. **Configure the Service Settings**:
+   - **Name**: `trafficlens` *(or your preferred name)*
+   - **Region**: Closest to your location (e.g. *Singapore / Frankfurt / Oregon*)
+   - **Branch**: `main`
+   - **Runtime**: `Node`
+   - **Build Command**: `npm run build`
+   - **Start Command**: `npm start`
+   - **Instance Type**: `Free`
+
+5. **Advanced Settings (Optional)**:
+   - **Health Check Path**: `/api/health`
+   - **Environment Variables**:
+     - `NODE_ENV` = `production`
+     - *(Optional)* `OTD_REALTIME_API_KEY` = `your_key_here` (if using live GPS feed)
+
+6. **Deploy**:
+   - Click **Create Web Service**.
+   - Render will build the frontend assets, start the backend, and provide your live public HTTPS URL:
+     ```
+     https://<your-service-name>.onrender.com
+     ```
+
+7. **Verify Public Deployment**:
+   - Open your Render URL (e.g., `https://trafficlens.onrender.com`).
+   - Confirm that the live traffic map, metrics sidebar, route planner, public transit schedules, and simulation controls function seamlessly.
+   - Confirm that refreshing any sub-view loads properly via SPA fallback.
